@@ -309,6 +309,43 @@ class IngestCorosFitHelpersTest(unittest.TestCase):
         self.assertEqual(len(weekly_calls), 1)
         self.assertEqual(len(readme_calls), 1)
 
+    def test_sync_records_skips_clock_week_without_plan(self) -> None:
+        # Post-block: the clock week has no plan file. Ingest must not exit; it
+        # skips the clock-week sync (and README refresh) but still syncs past weeks.
+        today = date(2030, 1, 9)
+        past_week = date(2029, 12, 31)
+        past_plan = m.WeekPlan(
+            source_relpath="plans/x.md",
+            week_start=past_week,
+            target_mileage="0",
+            primary_purpose="recovery",
+            day_plans=[],
+        )
+        synced: list[date] = []
+
+        def fake_sync_week(week_start, *args, **kwargs):
+            synced.append(week_start)
+            return {
+                "week_plan": past_plan,
+                "weekly_path": None,
+                "synced_entry_dates": [],
+                "total_miles": 0.0,
+                "status": "",
+            }
+
+        with patch.object(m, "has_week_plan", side_effect=lambda w: w == past_week), patch.object(
+            m, "past_weeks_with_plan_and_log", return_value={past_week}
+        ), patch.object(m, "sync_week", side_effect=fake_sync_week):
+            result = m.sync_records(today, update_logs=True, update_readme_flag=True)
+
+        self.assertEqual(synced, [past_week])
+        self.assertIsNone(result["week_plan"])
+        self.assertEqual(result["uncovered_activity_dates"], [])
+
+    def test_has_week_plan_false_for_unplanned_week(self) -> None:
+        self.assertFalse(m.has_week_plan(date(2030, 1, 7)))
+        self.assertTrue(m.has_week_plan(date(2026, 11, 30)))
+
     def test_sync_records_aggregates_multiple_same_day_activities(self) -> None:
         week_start = date(2026, 6, 29)
         today = date(2026, 7, 1)

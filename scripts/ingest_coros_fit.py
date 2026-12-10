@@ -56,7 +56,7 @@ from weekly_entries import (
     weekly_log_path,
     upsert_weekly_log,
 )
-from weekly_plan import WEEKS_DIR, DayPlan, WeekPlan, load_week_plan
+from weekly_plan import WEEKS_DIR, DayPlan, WeekPlan, has_week_plan, load_week_plan
 
 @dataclass
 class SubjectiveUpdate:
@@ -431,7 +431,11 @@ def sync_records(
     # day, a week later, or months later. Sync the clock week (it owns the README
     # current-week refresh and planned-day seeding) plus the week of every
     # imported activity and every dated subjective note, however far in the past.
-    target_weeks = {clock_week}
+    # After the plan block ends there may be no plan for the clock week; then the
+    # clock-week sync (and README refresh) is skipped rather than aborting ingest.
+    # Activity/note weeks without a plan still fail loudly in sync_week.
+    clock_has_plan = has_week_plan(clock_week)
+    target_weeks = {clock_week} if clock_has_plan else set()
     for activity in recent_activities or []:
         target_weeks.add(monday_of(activity.local_date))
     for day_date in subjective_updates or {}:
@@ -442,8 +446,9 @@ def sync_records(
 
     # The clock week syncs first and is the only week allowed to touch README, so
     # correcting an old week never rolls the current-week block backward.
-    week_results: dict[date, dict[str, object]] = {
-        clock_week: sync_week(
+    week_results: dict[date, dict[str, object]] = {}
+    if clock_has_plan:
+        week_results[clock_week] = sync_week(
             clock_week,
             today,
             update_logs=update_logs,
@@ -451,7 +456,6 @@ def sync_records(
             recent_activities=recent_activities,
             subjective_updates=subjective_updates,
         )
-    }
     for week_start in sorted(target_weeks - {clock_week}):
         week_results[week_start] = sync_week(
             week_start,
@@ -482,13 +486,14 @@ def sync_records(
     else:
         uncovered_activity_dates = []
 
-    clock_result = week_results[clock_week]
+    clock_result = week_results.get(clock_week)
     return {
-        "week_plan": clock_result["week_plan"],
+        "clock_week_synced": clock_result is not None,
+        "week_plan": clock_result["week_plan"] if clock_result else None,
         "weekly_paths": weekly_paths,
         "synced_entry_dates": sorted(set(synced_entry_dates)),
-        "total_miles": clock_result["total_miles"],
-        "status": clock_result["status"],
+        "total_miles": clock_result["total_miles"] if clock_result else None,
+        "status": clock_result["status"] if clock_result else None,
         "uncovered_activity_dates": uncovered_activity_dates,
     }
 
@@ -582,7 +587,7 @@ def main() -> int:
     if isinstance(weekly_paths, list):
         for weekly_path in weekly_paths:
             print(f"Weekly log updated: {summarize.repo_relpath(weekly_path)}")
-    if update_readme_flag:
+    if update_readme_flag and sync_result["clock_week_synced"]:
         print(f"README current week refreshed: {summarize.repo_relpath(README_PATH)}")
     if manifest_path is not None:
         print(f"Manifest updated: {summarize.repo_relpath(manifest_path)}")

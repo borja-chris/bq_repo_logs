@@ -107,6 +107,11 @@ def parse_week_file(target_week: date) -> WeekPlan | None:
     )
 
 
+def has_week_plan(target_week: date) -> bool:
+    """Non-raising check: does a block week file or pre-block entry exist?"""
+    return parse_week_file(target_week) is not None or parse_pre_block_week(target_week) is not None
+
+
 def load_week_plan(target_week: date) -> WeekPlan:
     plan = parse_week_file(target_week)
     if plan is None:
