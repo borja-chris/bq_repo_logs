@@ -628,5 +628,113 @@
     "longitude": -73.952003,
     "sha256": "36dd0f776bd0e58f51bdfa29916b45142cd526e622adc1991bff50a5f21d03db",
     "sportType": 100
+  },
+  "481811429031182539": {
+    "date": "2026-11-16",
+    "fetched_at": "2026-12-10T08:34:56-05:00",
+    "filename": "481811429031182539.fit",
+    "latitude": 40.812,
+    "longitude": -73.950996,
+    "sha256": "e16c8038008855470280a7ccbc7bcd885f27f7c771c506629b7aa4931c1b385b",
+    "sportType": 100
+  },
+  "481811429031182540": {
+    "date": "2026-11-16",
+    "fetched_at": "2026-12-10T08:34:56-05:00",
+    "filename": "481811429031182540.fit",
+    "latitude": 40.805,
+    "longitude": -73.945,
+    "sha256": "0fb497abb9fa98a3e3c8e413ec25bfdc605baa74dde3db8b600602d116a0ad21",
+    "sportType": 100
+  },
+  "481811429031182541": {
+    "date": "2026-11-16",
+    "fetched_at": "2026-12-10T08:34:56-05:00",
+    "filename": "481811429031182541.fit",
+    "latitude": 40.805,
+    "longitude": -73.945,
+    "sha256": "2a077512acd00cad7d996ef7b1a25c66205b5e6e8554f085b152a7f09eafc055",
+    "sportType": 100
+  },
+  "481833007483748853": {
+    "date": "2026-11-17",
+    "fetched_at": "2026-12-10T08:34:56-05:00",
+    "filename": "481833007483748853.fit",
+    "latitude": 40.813,
+    "longitude": -73.950996,
+    "sha256": "479c4a40dc2affe5a01689c405de105e0264da3ef442594723f8aab29442818b",
+    "sportType": 100
+  },
+  "481914937998868780": {
+    "date": "2026-11-21",
+    "fetched_at": "2026-12-10T08:34:57-05:00",
+    "filename": "481914937998868780.fit",
+    "latitude": 40.445,
+    "longitude": -79.996002,
+    "sha256": "ce0e6bec1c27e70d691019fa68f33da100d57cec4ae3af11efe75b7e4ddcfd1c",
+    "sportType": 100
+  },
+  "481964961753497901": {
+    "date": "2026-11-23",
+    "fetched_at": "2026-12-10T08:34:57-05:00",
+    "filename": "481964961753497901.fit",
+    "latitude": 24.575001,
+    "longitude": -75.952003,
+    "sha256": "7f5b43db30125014855cce4460d182136215a15a23f71568a6b3360801912691",
+    "sportType": 100
+  },
+  "481998355390562304": {
+    "date": "2026-11-24",
+    "fetched_at": "2026-12-10T08:34:58-05:00",
+    "filename": "481998355390562304.fit",
+    "latitude": null,
+    "longitude": null,
+    "sha256": "4ced5b3a609dd8ab5e5835d185314d77d25af6f8b2de5c8dd11b8155b7fc3cdb",
+    "sportType": 101
+  },
+  "482045728074530818": {
+    "date": "2026-11-25",
+    "fetched_at": "2026-12-10T08:34:58-05:00",
+    "filename": "482045728074530818.fit",
+    "latitude": null,
+    "longitude": null,
+    "sha256": "4cfaaf9b98dc94498a51ebe8e15158071ee2e2755a861f08bfe58d1a223a80c5",
+    "sportType": 101
+  },
+  "482045728074530819": {
+    "date": "2026-11-26",
+    "fetched_at": "2026-12-10T08:34:58-05:00",
+    "filename": "482045728074530819.fit",
+    "latitude": null,
+    "longitude": null,
+    "sha256": "78a073760e8430acc6f9ace7d9d3ca23cd148e2a7b20597760d7dfcd4c81c087",
+    "sportType": 101
+  },
+  "482250126643986633": {
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-10T08:34:59-05:00",
+    "filename": "482250126643986633.fit",
+    "latitude": 40.813,
+    "longitude": -73.949997,
+    "sha256": "74a901450763cbd4616b790826d68eb668340f4ca69f169f52b8d1266bbf677e",
+    "sportType": 100
+  },
+  "482263812284645578": {
+    "date": "2026-12-06",
+    "fetched_at": "2026-12-10T08:34:59-05:00",
+    "filename": "482263812284645578.fit",
+    "latitude": 40.744999,
+    "longitude": -73.844002,
+    "sha256": "a9fbf1d98d5df23898b8c2d2497b759522ea7592eb4d23379f29d35bc8cc3ac4",
+    "sportType": 100
+  },
+  "482263812284645579": {
+    "date": "2026-12-06",
+    "fetched_at": "2026-12-10T08:34:59-05:00",
+    "filename": "482263812284645579.fit",
+    "latitude": 40.744999,
+    "longitude": -73.844002,
+    "sha256": "c1c1fa5203f67920f97d909abe647dad547f492ffb2d7d5a73881192ea6862c7",
+    "sportType": 100
   }
 }

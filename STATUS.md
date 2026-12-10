@@ -2,27 +2,22 @@
 
 # Training Status
 
-Updated 2026-11-16. Regenerate: `.venv/bin/python scripts/status_digest.py`.
+Updated 2026-12-10. Regenerate: `.venv/bin/python scripts/status_digest.py`.
 
-## Current Week (week of 2026-11-16)
+## Current Week (week of 2026-12-07)
 
-- Target mileage: `about 33-37`
-- Actual mileage so far: `0.00`
-- Status: `No days logged yet`
-- Primary purpose: post-Japan re-entry with SOS restored; last full SOS week before cruise
-- Days: none yet
-- Warnings: none logged
+- No weekly log yet for this week.
 
 ## Block Position
 
-- 2026 half-marathon block: week 16 of 18 (starts 2026-08-03, race 2026-12-06)
+- 2026 half-marathon block: post-block (starts 2026-08-03, race 2026-12-06)
 - Grid: `plans/2026-half-marathon/BLOCK_OVERVIEW.md`; facts/rules: `sources/00_canonical_context.md`
 
 ## Recent Weeks
 
 | Week of | Target | Actual | Status |
 | --- | --- | --- | --- |
-| 2026-10-26 | `about 50` | `19.45` | `Sunday run logged` |
-| 2026-11-02 | `about 53` | `10.90` | `Sunday off logged` |
 | 2026-11-09 | `about 25` | `23.91` | `Sunday run logged` |
-| 2026-11-16 | `about 33-37` | `0.00` | `No days logged yet` |
+| 2026-11-16 | `about 33-37` | `24.30` | `Saturday run logged` |
+| 2026-11-23 | `about 30` | `16.60` | `Thursday run logged` |
+| 2026-11-30 | `about 28-32 before small rounding differences, including race` | `17.35` | `Sunday run logged` |
