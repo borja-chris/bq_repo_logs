@@ -1,6 +1,6 @@
 # 2027 Marathon Season — Design
 
-Date: 2026-12-10. Status: draft for operator approval.
+Date: 2026-12-10. Status: approved by operator 2026-12-10.
 
 ## Intent and the why
 
