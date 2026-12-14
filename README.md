@@ -15,6 +15,28 @@ Current working frame:
 Use `sources/` for durable planning context, `plans/` for upcoming training, `logs/` for completed work, `retros/` for reviews, and `decisions/` for meaningful changes to the plan.
 The active weekly log lives in `logs/weekly/week_YYYY-MM-DD.md`; daily entries are appended under the weekly summary there. Any `logs/daily/` content is historical only.
 
+## Home Trip Jump Rope (2026-12-14 → 2027-01-03)
+
+No running until 2027-01-04. Rope is the only training: 30 min/day (not counting stretching), Sundays off.
+Full plan and rationale: [decisions/2026-12-14_home_trip_jump_rope_regimen.md](decisions/2026-12-14_home_trip_jump_rope_regimen.md).
+
+| Block | Time | Content |
+| --- | --- | --- |
+| Prep | 0–5 min | Ankle circles; 2×15 calf raises; 2×15 tib raises; 1 min easy two-foot bounce |
+| Rope main set | 5–25 min | Interval set for the week (below) |
+| Strength finisher | 25–30 min | Alternate days. **A:** single-leg calf raises 2×12/leg, split squats 2×10/leg. **B:** glute bridges 2×15, side plank 2×30s/side, tib raises 1×20 |
+
+| Week | Main set (20 min) | Jumping time |
+| --- | --- | --- |
+| Mon 2026-12-14 → Sun 12-20 | 20 × (30s jump / 30s rest) | 10:00 |
+| Mon 2026-12-21 → Sun 12-27 | 20 × (40s / 20s); 2 days/wk speed up every 4th round | 13:20 |
+| Mon 2026-12-28 → Sun 2027-01-03 | 10 × (90s / 30s); 2 days/wk speed up every 4th round | 15:00 |
+
+- **Hold:** any shin pain during or after a session, or shin tenderness the next morning: repeat the current week's set.
+- **Stop:** pain that changes how you jump, or lasts more than 2 days: stop jumping and get it checked by a professional.
+- **From 2027-01-04:** rope drops to 5–15 min about 2×/wk alongside running.
+- Log on the watch as COROS Jump Rope.
+
 ## Current Week
 
 <!-- current-week:start -->

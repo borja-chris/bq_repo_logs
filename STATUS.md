@@ -2,9 +2,9 @@
 
 # Training Status
 
-Updated 2026-12-10. Regenerate: `.venv/bin/python scripts/status_digest.py`.
+Updated 2026-12-14. Regenerate: `.venv/bin/python scripts/status_digest.py`.
 
-## Current Week (week of 2026-12-07)
+## Current Week (week of 2026-12-14)
 
 - No weekly log yet for this week.
 
